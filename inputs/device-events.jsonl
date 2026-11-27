@@ -1,0 +1,20 @@
+{"received": 0, "kind": "request", "source": "desk", "data": {"id": "a0", "inlet": "ditch-a", "before": 50, "min_ml": 220}}
+{"received": 5, "kind": "valve_state", "source": "unit", "data": {"boot": 1, "action": "v1", "inlet": "ditch-a", "meter_count": 0}}
+{"received": 10, "kind": "bottle_state", "source": "unit", "data": {"boot": 1, "action": "b01", "position": "b1"}}
+{"received": 14, "kind": "pulse", "source": "unit", "data": {"boot": 1, "action": "v1", "meter_count": 180, "destination": "waste"}}
+{"received": 15, "kind": "temperature", "source": "fridge", "data": {"seq": 1, "c": 5.4, "at": 15}}
+{"received": 32, "kind": "pulse", "source": "unit", "data": {"boot": 1, "action": "v1", "meter_count": 410, "destination": "b1"}}
+{"received": 33, "kind": "sample_end", "source": "unit", "data": {"boot": 1, "action": "draw1", "id": "a0", "position": "b1"}}
+{"received": 34, "kind": "request", "source": "desk", "data": {"id": "a1", "inlet": "ditch-a", "before": 100, "min_ml": 220}}
+{"received": 36, "kind": "request", "source": "desk", "data": {"id": "b1", "inlet": "ditch-b", "before": 78, "min_ml": 185, "urgent": true}}
+{"received": 39, "kind": "valve_accepted", "source": "unit", "data": {"boot": 1, "action": "v2", "inlet": "ditch-b"}}
+{"received": 41, "kind": "bottle_state", "source": "unit", "data": {"boot": 1, "action": "b02", "position": "b2"}}
+{"received": 47, "kind": "disconnect", "source": "unit", "data": {"boot": 1}}
+{"received": 51, "kind": "restart", "source": "unit", "data": {"boot": 2, "meter_count": 0}}
+{"received": 55, "kind": "pulse", "source": "unit", "data": {"boot": 1, "action": "v2", "meter_count": 648, "destination": "waste"}}
+{"received": 59, "kind": "valve_state", "source": "unit", "data": {"boot": 2, "action": "v3", "inlet": "ditch-b", "meter_count": 2}}
+{"received": 62, "kind": "bottle_state", "source": "unit", "data": {"boot": 2, "action": "b03", "position": "b3"}}
+{"received": 64, "kind": "temperature", "source": "fridge", "data": {"seq": 2, "c": 9.4, "at": 52}}
+{"received": 77, "kind": "pulse", "source": "unit", "data": {"boot": 2, "action": "v3", "meter_count": 274, "destination": "waste"}}
+{"received": 79, "kind": "inventory", "source": "steward", "data": {"seal": "S92", "position": "b2", "actual_ml": 96, "at": 78}}
+{"received": 83, "kind": "collect", "source": "lab", "data": {"seal": "S91", "by": 83}}

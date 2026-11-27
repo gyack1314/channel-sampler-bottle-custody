@@ -1,0 +1,34 @@
+{
+  "intakes": {
+    "ditch-a": {
+      "flush_ml": 160,
+      "idle_s": 40
+    },
+    "ditch-b": {
+      "flush_ml": 240,
+      "idle_s": 25
+    }
+  },
+  "bottles": {
+    "b1": {
+      "seal": "S91",
+      "max_ml": 350
+    },
+    "b2": {
+      "seal": "S92",
+      "max_ml": 350
+    },
+    "b3": {
+      "seal": "S93",
+      "max_ml": 200
+    }
+  },
+  "hold": {
+    "min_c": 2,
+    "max_c": 8,
+    "max_s": 180
+  },
+  "pump": {
+    "rate_ml_s": 20
+  }
+}
